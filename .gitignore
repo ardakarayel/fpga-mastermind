@@ -1,0 +1,5 @@
+*.fs
+project.json
+project_pnr.json
+abc.history
+*.vcd
